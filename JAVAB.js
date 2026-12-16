@@ -361,3 +361,16 @@ function showToast(title, message) {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
     else init();
 })();
+
+
+// Ticket de personas: ?p=1 a 4 en el link (sin p, no se muestra)
+(function () {
+    const n = parseInt(new URLSearchParams(location.search).get('p'), 10);
+    if (!(n >= 1 && n <= 4)) return;
+    const words = ['una persona', 'dos personas', 'tres personas', 'cuatro personas'];
+    const t = document.getElementById('guestTicket');
+    if (!t) return;
+    document.getElementById('guestCountWords').textContent = words[n - 1];
+    document.getElementById('guestCountStub').textContent = 'ADMITE · ' + n;
+    t.hidden = false;
+})();

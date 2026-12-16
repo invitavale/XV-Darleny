@@ -1094,3 +1094,59 @@ section {
 }
 .color-dot.ok::after { display: none; }
 .palette-label { margin-bottom: .2rem; }
+
+/* ===== Ticket de personas ===== */
+.guest-ticket[hidden] { display: none; }
+.guest-ticket {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    max-width: 400px;
+    margin: 4.2rem auto 0;
+    background: #FBF8F2;
+    border-radius: 8px;
+    color: #1E3557;
+    filter: drop-shadow(0 10px 18px rgba(30, 53, 87, .22));
+    -webkit-mask: radial-gradient(circle 13px at 0 50%, transparent 12px, #000 13px) left / 51% 100% no-repeat,
+                  radial-gradient(circle 13px at 100% 50%, transparent 12px, #000 13px) right / 51% 100% no-repeat;
+            mask: radial-gradient(circle 13px at 0 50%, transparent 12px, #000 13px) left / 51% 100% no-repeat,
+                  radial-gradient(circle 13px at 100% 50%, transparent 12px, #000 13px) right / 51% 100% no-repeat;
+}
+.gt-main {
+    flex: 1;
+    margin: 6px 0 6px 6px;
+    padding: .9rem 1.4rem 1rem;
+    text-align: center;
+    border: 1.5px solid #D9B967;
+    border-right: 0;
+    border-radius: 5px 0 0 5px;
+}
+.gt-crown { width: 46px; display: block; margin: 0 auto .2rem; }
+.gt-kicker { font-family: 'Bodoni Moda', serif; font-size: .72rem; letter-spacing: 3px; margin: 0; }
+.gt-rule { display: block; height: 1px; background: #D9B967; margin: .5rem 1.5rem; }
+.gt-text { font-family: 'Bodoni Moda', serif; font-style: italic; font-size: .98rem; margin: 0; }
+.gt-count { font-family: 'Great Vibes', cursive; font-size: 2.3rem; line-height: 1.15; color: #2C4D7E; margin: .1rem 0 0; }
+.gt-stub {
+    width: 62px;
+    margin: 6px 6px 6px 0;
+    border-left: 2px dotted #D9B967;
+    background: #2C4D7E;
+    color: #FBF8F2;
+    border-radius: 0 5px 5px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.gt-stub span {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-family: 'Bodoni Moda', serif;
+    font-size: .85rem;
+    letter-spacing: 3px;
+    white-space: nowrap;
+}
+@media (max-width: 768px) {
+    .guest-ticket { margin: 3.6rem 1.6rem 0; }
+    .gt-main { padding: .8rem .8rem .9rem; }
+    .gt-count { font-size: 2rem; }
+}
